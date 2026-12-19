@@ -199,7 +199,9 @@
     }
   }
   reduce.addEventListener?.('change',e=>{
-    if(e.matches){destroyThree();scrollCleanup?.();scrollCleanup=null;cardCleanups.forEach(fn=>fn());cardCleanups=[];if(hero&&heroPointer)hero.removeEventListener('pointermove',heroPointer);if(hero&&heroLeave)hero.removeEventListener('pointerleave',heroLeave);heroPointer=null;heroLeave=null;}\n    else init();\n  });
+    if(e.matches){destroyThree();scrollCleanup?.();scrollCleanup=null;cardCleanups.forEach(fn=>fn());cardCleanups=[];if(hero&&heroPointer)hero.removeEventListener('pointermove',heroPointer);if(hero&&heroLeave)hero.removeEventListener('pointerleave',heroLeave);heroPointer=null;heroLeave=null;}
+    else init();
+  });
   addEventListener('pagehide',destroyThree,{once:true});
   init();
   window.JO_CINEMA={
