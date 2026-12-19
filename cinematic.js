@@ -49,6 +49,7 @@
   function initProjectInteractions(){
     if(reduce.matches||!fine.matches)return;
     document.querySelectorAll('.project-card').forEach(card=>{
+      card.style.setProperty('--cinema-card-lift',config.cardLift+'px');
       const move=e=>{
         const r=card.getBoundingClientRect();
         const x=clamp((e.clientX-r.left)/r.width,0,1);
