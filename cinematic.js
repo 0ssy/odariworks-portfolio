@@ -42,7 +42,8 @@
       hero.style.setProperty('--hero-pointer-y','0px');
       hero.style.setProperty('--cinema-line-x','0px');
       pointer={x:0,y:0};
-    },{passive:true});
+    };
+    hero.addEventListener('pointerleave',heroLeave,{passive:true});
   }
 
   function initProjectInteractions(){
@@ -198,7 +199,8 @@
       else addEventListener('load',start,{once:true});
     }
   }
-  reduce.addEventListener?.('change',e=>{\n    if(e.matches){destroyThree();scrollCleanup?.();scrollCleanup=null;cardCleanups.forEach(fn=>fn());cardCleanups=[];if(hero&&heroPointer)hero.removeEventListener('pointermove',heroPointer);if(hero&&heroLeave)hero.removeEventListener('pointerleave',heroLeave);heroPointer=null;heroLeave=null;}\n    else init();\n  });
+  reduce.addEventListener?.('change',e=>{
+    if(e.matches){destroyThree();scrollCleanup?.();scrollCleanup=null;cardCleanups.forEach(fn=>fn());cardCleanups=[];if(hero&&heroPointer)hero.removeEventListener('pointermove',heroPointer);if(hero&&heroLeave)hero.removeEventListener('pointerleave',heroLeave);heroPointer=null;heroLeave=null;}\n    else init();\n  });
   addEventListener('pagehide',destroyThree,{once:true});
   init();
   window.JO_CINEMA={
