@@ -25,17 +25,23 @@
   onScroll();
 
   function initProjectMotion() {
-    if (!window.gsap || !window.ScrollTrigger || reduceMotion.matches) return;
+    if (reduceMotion.matches || !finePointer.matches) return;
     const cards = [...document.querySelectorAll('.project-card')];
-    cards.forEach((card, index) => {
-      window.gsap.fromTo(card,
-        { autoAlpha: 0, y: config.revealDistance, rotateX: 2.5, transformPerspective: 900 },
-        { autoAlpha: 1, y: 0, rotateX: 0, duration: .85, delay: (index % 3) * .055,
-          ease: 'power3.out', clearProps: 'opacity,visibility,transform',
-          scrollTrigger: { trigger: card, start: 'top 91%', once: true } }
-      );
+    cards.forEach(card => {
+      const move = event => {
+        const bounds = card.getBoundingClientRect();
+        const x = (event.clientX - bounds.left) / bounds.width - .5;
+        const y = (event.clientY - bounds.top) / bounds.height - .5;
+        card.style.setProperty('--card-tilt-x', (x * config.projectTilt) + 'deg');
+        card.style.setProperty('--card-tilt-y', (-y * config.projectTilt) + 'deg');
+      };
+      const leave = () => {
+        card.style.setProperty('--card-tilt-x','0deg');
+        card.style.setProperty('--card-tilt-y','0deg');
+      };
+      card.addEventListener('pointermove',move,{passive:true});
+      card.addEventListener('pointerleave',leave,{passive:true});
     });
-    window.ScrollTrigger.refresh();
   }
 
   function loadThree() {
