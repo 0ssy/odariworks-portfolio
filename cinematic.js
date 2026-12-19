@@ -14,7 +14,7 @@
   const sceneCanvas = document.querySelector('.hero-scene');
   let raf = 0, renderer = null, scene = null, camera = null, rig = null;
   let observer = null, pointer = {x:0,y:0}, sceneVisible = false;
-  let scrollRaf = 0, heroPointer = null, cardCleanups = [];
+  let scrollRaf = 0, heroPointer = null, heroLeave = null, cardCleanups = [], scrollCleanup = null;
 
   const clamp = (v,min,max) => Math.max(min,Math.min(max,v));
   function updateScroll(){
@@ -37,7 +37,7 @@
       pointer.x=x*2; pointer.y=y*2;
     };
     hero.addEventListener('pointermove',heroPointer,{passive:true});
-    hero.addEventListener('pointerleave',()=>{
+    heroLeave=()=>{
       hero.style.setProperty('--hero-pointer-x','0px');
       hero.style.setProperty('--hero-pointer-y','0px');
       hero.style.setProperty('--cinema-line-x','0px');
@@ -198,12 +198,12 @@
       else addEventListener('load',start,{once:true});
     }
   }
-  reduce.addEventListener?.('change',e=>{if(e.matches)destroyThree();else loadThree()});
+  reduce.addEventListener?.('change',e=>{\n    if(e.matches){destroyThree();scrollCleanup?.();scrollCleanup=null;cardCleanups.forEach(fn=>fn());cardCleanups=[];if(hero&&heroPointer)hero.removeEventListener('pointermove',heroPointer);if(hero&&heroLeave)hero.removeEventListener('pointerleave',heroLeave);heroPointer=null;heroLeave=null;}\n    else init();\n  });
   addEventListener('pagehide',destroyThree,{once:true});
   init();
   window.JO_CINEMA={
     config,
-    destroy:()=>{destroyThree();scrollCleanup?.();cardCleanups.forEach(fn=>fn());cardCleanups=[];if(hero&&heroPointer)hero.removeEventListener('pointermove',heroPointer)},
+    destroy:()=>{destroyThree();scrollCleanup?.();cardCleanups.forEach(fn=>fn());cardCleanups=[];if(hero&&heroPointer)hero.removeEventListener('pointermove',heroPointer);if(hero&&heroLeave)hero.removeEventListener('pointerleave',heroLeave)},
     refresh:()=>window.ScrollTrigger?.refresh()
   };
 })();
