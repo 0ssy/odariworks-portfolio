@@ -410,3 +410,64 @@ body { overflow-x: clip; }
   *,*::before,*::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .hero h1 em::after { animation: none; transform: scaleX(1); }
 }
+
+
+/* Contact correction: remove the empty rail track and give the closing
+   section a natural height. Contact methods become three readable columns. */
+.contact-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 0;
+  align-content: start;
+  row-gap: 0;
+  padding-top: clamp(5.5rem, 8vw, 7rem);
+}
+.contact-section > .section-rail { display: none; }
+.contact-content {
+  width: min(100%, 1120px);
+  max-width: none;
+  margin-inline: auto;
+}
+.contact-details {
+  width: 100%;
+  max-width: 1120px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem clamp(1.25rem, 3vw, 2.5rem);
+  margin-top: 1.2rem;
+}
+.contact-details > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .65rem;
+  padding-top: .85rem;
+  border-top: 1px solid rgba(255,237,183,.2);
+}
+.contact-details dt { line-height: 1.4; }
+.contact-details dd { min-width: 0; }
+.contact-details a {
+  display: inline-block;
+  max-width: 100%;
+  font-size: clamp(.62rem, .8vw, .76rem);
+  letter-spacing: -.025em;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+.contact-footer {
+  width: min(100%, 1120px);
+  margin: clamp(3.25rem, 5vw, 4.5rem) auto 0;
+}
+@media (max-width: 760px) {
+  .contact-section {
+    display: block;
+    min-height: 0;
+    padding: 5rem var(--ow-gutter) 1.1rem;
+  }
+  .contact-details { grid-template-columns: 1fr; gap: 1rem; }
+  .contact-details a {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: .72rem;
+  }
+  .contact-footer { margin: 3rem auto 0; }
+}
