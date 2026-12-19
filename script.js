@@ -357,9 +357,43 @@
     initAtmosphere();
   }
 
+
+
+  function initTactileCards() {
+    const cards = document.querySelectorAll('.project-card');
+    if (!cards.length || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    cards.forEach((card) => {
+      const move = (event) => {
+        const rect = card.getBoundingClientRect();
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+        card.style.setProperty('--card-pointer-x', `${x}px`);
+        card.style.setProperty('--card-pointer-y', `${y}px`);
+      };
+      card.addEventListener('pointermove', move, { passive: true });
+    });
+
+    const portrait = document.querySelector('.hero-portrait-wrap');
+    const hero = document.querySelector('.hero');
+    if (portrait && hero) {
+      hero.addEventListener('pointermove', (event) => {
+        const rect = hero.getBoundingClientRect();
+        const x = ((event.clientX - rect.left) / rect.width - .5) * 10;
+        const y = ((event.clientY - rect.top) / rect.height - .5) * 8;
+        portrait.style.setProperty('--orbit-x', `${x}px`);
+        portrait.style.setProperty('--orbit-y', `${y}px`);
+      }, { passive: true });
+      hero.addEventListener('pointerleave', () => {
+        portrait.style.setProperty('--orbit-x', '0px');
+        portrait.style.setProperty('--orbit-y', '0px');
+      }, { passive: true });
+    }
+  }
+
   if (year) year.textContent = String(new Date().getFullYear());
   initNavigation();
   initProjectFilters();
+  initTactileCards();
   setupMotionPreference();
 
   window.JO_MOTION = {
