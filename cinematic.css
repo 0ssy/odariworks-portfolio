@@ -277,17 +277,17 @@ body { overflow-x: clip; }
 .project-card:focus-within::after { opacity: .7; }
 .project-card h3 { transition: color .3s ease; }
 .project-card:hover h3 { color: var(--terracotta); }
-.project-card:first-child h3,
-.project-card:first-child:hover h3 { color: var(--cream); }
-.project-card:first-child h3 > span { color: var(--mint); }
-.project-card:first-child .project-label,
-.project-card:first-child .project-number { color: rgba(255,237,183,.7); }
-.project-card:first-child .project-description,
-.project-card:first-child .project-facts dd { color: rgba(255,237,183,.78); }
-.project-card:first-child .project-flow li { color: var(--cream); border-color: rgba(255,237,183,.2); }
-.project-card:first-child .project-details { border-color: rgba(255,237,183,.2); }
-.project-card:first-child .project-details summary { color: var(--mint); }
-.project-card:first-child .tag-list span { border-color: rgba(255,237,183,.28); color: var(--cream); }
+.project-group[data-project-group="featured"] .project-card:first-child h3,
+.project-group[data-project-group="featured"] .project-card:first-child:hover h3 { color: var(--cream); }
+.project-group[data-project-group="featured"] .project-card:first-child h3 > span { color: var(--mint); }
+.project-group[data-project-group="featured"] .project-card:first-child .project-label,
+.project-group[data-project-group="featured"] .project-card:first-child .project-number { color: rgba(255,237,183,.7); }
+.project-group[data-project-group="featured"] .project-card:first-child .project-description,
+.project-group[data-project-group="featured"] .project-card:first-child .project-facts dd { color: rgba(255,237,183,.78); }
+.project-group[data-project-group="featured"] .project-card:first-child .project-flow li { color: var(--cream); border-color: rgba(255,237,183,.2); }
+.project-group[data-project-group="featured"] .project-card:first-child .project-details { border-color: rgba(255,237,183,.2); }
+.project-group[data-project-group="featured"] .project-card:first-child .project-details summary { color: var(--mint); }
+.project-group[data-project-group="featured"] .project-card:first-child .tag-list span { border-color: rgba(255,237,183,.28); color: var(--cream); }
 .project-card .project-number { color: var(--project-accent,var(--terracotta)); }
 .project-card .project-description { font-size: .76rem; line-height: 1.75; }
 .project-card .project-flow { margin-top: 1rem; }
