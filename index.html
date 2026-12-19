@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#2B3A39" />
+  <meta name="description" content="Joseph Odari builds backend platforms, full-stack software, AI infrastructure, and systems that make useful ideas work." />
+  <meta property="og:title" content="Joseph Odari — Software & Systems Engineer" />
+  <meta property="og:description" content="Backend systems, full-stack projects, AI infrastructure, and the curious ideas underneath." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/public/images/joseph-odari-github-avatar.jpg" />
+  <title>Joseph Odari — Software &amp; Systems Engineer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%232B3A39'/%3E%3Ctext x='11' y='32' font-size='25' font-family='Georgia' fill='%23FFEDB7'%3EJ%3C/text%3E%3Cpath d='M31 14v19' stroke='%234ABA94' stroke-width='3'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="Joseph Odari, home"><span>JO</span><i aria-hidden="true">/</i></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#work">Projects</a>
+      <a href="#opensource">Open source</a>
+      <a href="#toolbox">Toolkit</a><a href="#notebook">Notebook</a><a href="https://github.com/0ssy" target="_blank" rel="noopener">GitHub ↗</a><a href="/public/resume/Joseph_Odari_Resume_Final.pdf" download>Résumé ↓</a>
+      <a class="nav-contact" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-ambience" aria-hidden="true"></div>
+      <canvas class="hero-atmosphere" aria-hidden="true"></canvas>
+      <div class="hero-light-sweep" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span class="status-dot" aria-hidden="true"></span> Software &amp; systems engineering <span class="eyebrow-place">— Nairobi, Kenya</span></p>
+        <h1 id="hero-title"><span class="hero-title-line"><span>Good ideas</span></span><span class="hero-title-line"><span>need good</span></span><span class="hero-title-line"><span><em>systems.</em></span></span></h1><p class="hero-identity">I work across the software stack, from backend APIs and storage systems to runtimes and AI infrastructure.</p>
+        <p class="hero-intro">I build backend foundations, full-stack products, and the infrastructure underneath useful software. I like exploring the whole path—from a clear interface and API contract down to data, runtimes, and recovery.</p>
+        <p class="hero-now"><span>Now building</span> <a href="https://github.com/0ssy/Elvaris" target="_blank" rel="noopener">Elvaris — a Rust operating system ↗</a></p>
+        <div class="hero-actions">
+          <a class="button button-mint" href="#work">Explore the work <span aria-hidden="true">↘</span></a>
+          <a class="text-link hero-resume" href="/public/resume/Joseph_Odari_Resume_Final.pdf" download="Joseph_Odari_Resume_Final.pdf">Download résumé <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-meta"><span>BBIT · Strathmore University</span><span>Expected 2028</span></div>
+      </div>
+      <div class="hero-portrait-wrap hero-character" aria-label="Joseph's illustrated character portrait">
+        <div class="portrait-light" aria-hidden="true"></div>
+        <div class="portrait-frame"><img src="/public/images/joseph-odari-github-avatar-cutout.png" alt="Joseph Odari's illustrated GitHub avatar, used as his portfolio character" width="480" height="540" fetchpriority="high" /></div>
+        <span class="portrait-index" aria-hidden="true">JO <b>/</b> 01</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-cue-icon" aria-hidden="true">↓</span><span>Scroll to explore</span></a>
+    </section>
+
+    <div class="signal-band" aria-label="Areas of focus">
+      <span>Backend engineering</span><i aria-hidden="true">✳</i><span>Full-stack software</span><i aria-hidden="true">✳</i><span>AI infrastructure</span><i aria-hidden="true">✳</i><span>Systems design</span>
+    </div>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="section-rail"><span class="section-number">01</span><span class="rail-rule"></span><span class="rail-label">A little context</span></div>
+      <div class="about-content">
+        <p class="eyebrow">The person behind the character</p>
+        <h2 id="about-title">Curiosity that<br /><em>goes a layer deeper.</em></h2>
+        <div class="about-columns">
+          <div class="about-lead-group"><figure class="about-photo"><img src="/public/images/joseph-odari-portrait.png" alt="Joseph Odari in his submitted portrait photo" /><figcaption>Joseph, off-screen</figcaption></figure><p class="about-lead">I’m Joseph, a Nairobi-based software engineer and BBIT student at Strathmore University. My work moves between practical applications and the lower-level ideas that make them dependable.</p></div>
+          <div class="about-detail"><p>I’ve built full-stack business workflows, REST APIs, concurrent systems, storage engines, and AI-oriented tools. I’m especially interested in how services coordinate, how failures are surfaced, and how software can be easier to understand and trust.</p><p>I’m seeking technical opportunities while completing my degree, and I enjoy learning with thoughtful teams. I also contribute targeted fixes and regression tests upstream; at Fifth Percent, I take part in the AI/ML community.</p></div>
+        </div>
+        <div class="proof-strip" aria-label="At a glance"><div><strong>03</strong><span>upstream PRs</span></div><div><strong>64</strong><span>tests reported in repo</span></div><div><strong>16</strong><span>default KV shards</span></div><div><strong>’28</strong><span>graduation target</span></div></div>
+        <div class="life-notes"><div class="life-note"><span class="life-label">How I work</span><p>Teamwork <i>·</i> communication <i>·</i> coordination</p></div><div class="life-note"><span class="life-label">Outside the terminal</span><p>Art <i>·</i> basketball <i>·</i> football <i>·</i> and plenty more</p></div></div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work" aria-labelledby="work-title">
+      <div class="section-rail"><span class="section-number">02</span><span class="rail-rule"></span><span class="rail-label">Selected work</span></div>
+      <div class="work-content">
+        <div class="section-heading-row"><div><p class="eyebrow">Built, tested, iterated</p><h2 id="work-title">A little bit of<br /><em>everything underneath.</em></h2></div><p class="section-intro">An open project gallery: full-stack products, backend systems, AI experiments, mobile tools, and software close to the machine.</p></div>
+        <div class="filter-row" role="group" aria-label="Filter projects">
+          <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">All work <span>17</span></button>
+          <button class="filter-chip" type="button" data-filter="backend" aria-pressed="false">Backend</button>
+          <button class="filter-chip" type="button" data-filter="fullstack" aria-pressed="false">Full-stack</button>
+          <button class="filter-chip" type="button" data-filter="systems" aria-pressed="false">Systems</button>
+          <button class="filter-chip" type="button" data-filter="ai" aria-pressed="false">AI &amp; infrastructure</button>
+          <button class="filter-chip" type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
+        </div>
+        <p class="filter-status" aria-live="polite" aria-atomic="true"></p>
+
+        <div class="project-groups" id="project-grid">
+          <section class="project-group" data-project-group="featured" aria-labelledby="group-featured">
+            <div class="project-group-heading"><h3 id="group-featured">Featured engineering</h3><p>The five strongest signals of my direction: an OS, developer platform, storage engine, coordination runtime, and ML system.</p></div>
+            <div class="project-grid">
+              <article class="project-card project-featured elvaris-card" data-categories="systems backend">
+            <div class="project-topline"><span class="project-label">In development · next major project</span><span class="project-number">01 / 17</span></div>
+            <h3>Elvaris<span>—</span>A Rust Operating System</h3>
+            <p class="project-description">A long-term OS project targeting x86-64 and ARM64, developed from the kernel up through native userland. Current work spans scheduling and syscall foundations, persistent storage, native utilities, and an early application-compatibility layer. Emulator-based testing and staged milestones keep the work measurable; its full reliability gate is still in progress.</p>
+            <ol class="project-flow" aria-label="Elvaris architecture path"><li>QEMU / UEFI path</li><li>Rust kernel</li><li>Syscalls &amp; scheduling</li><li>Native userland</li></ol>
+            <details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>Rust OS prototype targeting x86-64 and ARM64, with kernel/user-space separation and a documented QEMU/UEFI path.</dd><dt>Status</dt><dd>Work in progress; not presented as ready for daily use.</dd><dt>Joseph contribution</dt><dd>History includes Joseph-authored integration and reliability work, alongside co-authored/AI-assisted changes.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>Rust</span><span>Kernel</span><span>Persistent filesystem</span><span>Native userland</span><span>QEMU</span></div><a class="project-link" href="https://github.com/0ssy/Elvaris" target="_blank" rel="noopener" aria-label="Follow Elvaris operating system development on GitHub">Follow development <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card" data-categories="ai systems">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> Developer infrastructure</span><span class="project-number">02 / 17</span></div>
+            <h3>Prometheus<span>—</span>Engineering Intelligence OS</h3>
+            <p class="project-description">A local-first engineering platform for coordinating AI, simulation, project workflows, and hardware-facing capabilities through a CLI and HTTP API. It remains a release-candidate work in progress; simulated hardware is the default.</p>
+            <ol class="project-flow" aria-label="Prometheus request and capability path"><li>CLI / HTTP API</li><li>Capability registry</li><li>Service bootstrap</li><li>Simulation by default</li></ol>
+            <details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>Local-first engineering platform connecting software workflows with simulation and hardware-facing capabilities.</dd><dt>Architecture</dt><dd>Python/FastAPI, SQLAlchemy, SQLite, explicit service bootstrap, and capability registry as the execution/authorization boundary.</dd><dt>Status</dt><dd>Release candidate / WIP; release correctness, hardware confidence, and productization remain open.</dd><dt>Joseph contribution</dt><dd>Many commits are attributed to 0ssy; sampled Joseph changes include docs, packaging layout, and install/uninstall scripts.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>Python</span><span>CLI + API</span><span>Capability systems</span><span>Hardware bridge</span></div><a class="project-link" href="https://github.com/0ssy/prometheus" target="_blank" rel="noopener" aria-label="View Prometheus on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card" data-categories="systems">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> Storage · concurrency</span><span class="project-number">03 / 17</span></div>
+            <h3>In-Memory Key–Value Store</h3>
+            <p class="project-description">A thread-safe C++20 store combining open-addressed hashing, custom Arena and FreeList allocators, sharded reader/writer locking, and a write-ahead log for recovery and configurable durability.</p>
+            <ol class="project-flow" aria-label="Key-value store write path"><li>Key lookup</li><li>Open-addressed table</li><li>Sharded RW locks</li><li>WAL / recovery</li></ol>
+            <details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>In-process key–value storage addressing concurrent access and recovery.</dd><dt>Architecture</dt><dd>C++20 open-addressed hashing, sharded reader/writer locks, append-only WAL, checksums, and configurable sync modes.</dd><dt>Status</dt><dd>Prototype; compaction, transactions, replication, dynamic resharding, and hardening remain future work.</dd><dt>Joseph contribution</dt><dd>Repository commits are attributed to 0ssy; individual store and allocator authorship is not separated.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>C++20</span><span>Concurrency</span><span>Custom allocators</span><span>WAL</span></div><a class="project-link" href="https://github.com/0ssy/In-Memory--KV-store-Custom-Allocator" target="_blank" rel="noopener" aria-label="View key-value store on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card" data-categories="systems backend">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> Runtime · systems design</span><span class="project-number">04 / 17</span></div>
+            <h3>TRS Runtime</h3>
+            <p class="project-description">A domain-neutral coordination and provenance runtime. Models observations, intentions, commitments, authorization, and causal links so distributed systems can inspect what happened and why.</p>
+            <ol class="project-flow" aria-label="TRS record and replay path"><li>Signed records</li><li>Storage adapters</li><li>Replay / query</li><li>Causal links</li></ol>
+            <details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>Domain-neutral runtime for recording observations, intentions, commitments, authority, and causal links.</dd><dt>Architecture</dt><dd>Python reference runtime with signed records, storage adapters, replay/query components, API contracts, and formal-method artifacts.</dd><dt>Status</dt><dd>Reference core reported complete; audit closure, formal verification, and participant validation remain open.</dd><dt>Joseph contribution</dt><dd>Commits include verifier configuration, evidence/benchmarks, signing, and key handling. AI-assisted coding is disclosed.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>Runtime design</span><span>Replay</span><span>SDK / CLI</span><span>API contracts</span></div><a class="project-link" href="https://github.com/0ssy/trs-runtime" target="_blank" rel="noopener" aria-label="View TRS Runtime on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card" data-categories="ai systems">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> ML systems · featured</span><span class="project-number">05 / 17</span></div>
+            <h3>ChronosForge<span>—</span>Temporal Intelligence</h3>
+            <p class="project-description">A time-series forecasting vertical slice built around causal correctness: validated temporal data, leakage-aware evaluation, statistical and LSTM baselines, rolling-origin backtesting, uncertainty estimates, drift checks, and a versioned inference API.</p>
+            <ol class="project-flow" aria-label="ChronosForge model evaluation path"><li>Chronological data</li><li>Train-only scaling</li><li>Baselines / LSTM</li><li>Rolling-origin test</li></ol>
+            <details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>Time-series forecasting vertical slice focused on temporal validation and leakage-aware evaluation.</dd><dt>Architecture</dt><dd>Python/PyTorch, chronological splits, train-only scaling, baselines and LSTM, rolling-origin evaluation, quantile outputs, and inference fallbacks.</dd><dt>Status</dt><dd>Initial ten-day vertical slice; drift support is a scaffold. No deployment is claimed.</dd><dt>Joseph contribution</dt><dd>Five commits are attributed to 0ssy; feature-level attribution is not published.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>Python</span><span>PyTorch</span><span>Time series</span><span>Model serving</span></div><a class="project-link" href="https://github.com/0ssy/ChronosForge-Temporal-Intelligence-Platform" target="_blank" rel="noopener" aria-label="View ChronosForge on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+            <span class="project-stamp">10-DAY<br />VERTICAL SLICE</span>
+          </article>
+            </div>
+          </section>
+          <section class="project-group" data-project-group="systems" aria-labelledby="group-systems">
+            <div class="project-group-heading"><h3 id="group-systems">Systems programming & infrastructure</h3><p>Concurrency, networking, reliability, and tooling close to the runtime and operational boundary.</p></div>
+            <div class="project-grid">
+              <article class="project-card" data-categories="systems backend"><div class="project-topline"><span class="project-label">Memory management · subsystem</span><span class="project-number">06 / 17</span></div><h3>Custom Memory Allocator</h3><p class="project-description">Arena and FreeList allocation strategies, plus STL adapters, live inside the same repository as the in-memory key–value store. This is a distinct subsystem, not a separate repository.</p><details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>Allocation strategies for bulk reset and per-object reuse within the KV-store codebase.</dd><dt>Architecture</dt><dd>Arena and FreeList implementations, STL adapters, and optional mutex wrapper share the KV-store repository.</dd><dt>Status</dt><dd>A subsystem, not a separate repository or release.</dd><dt>Joseph contribution</dt><dd>Repository-level commits are attributed to 0ssy; allocator-specific history is not separated.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>C++20</span><span>Arena</span><span>FreeList</span><span>STL adapters</span></div><a class="project-link" href="https://github.com/0ssy/In-Memory--KV-store-Custom-Allocator" target="_blank" rel="noopener">View shared repository <span aria-hidden="true">↗</span></a></div></article>
+              <article class="project-card" data-categories="systems backend">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> Networking · Java</span><span class="project-number">07 / 17</span></div>
+            <h3>Multi-Threaded Chat Server</h3>
+            <p class="project-description">A Java TCP chat platform with framed protocol handling, concurrent sessions and rooms, H2 or in-memory storage, optional TLS, authentication, and rate limits. Its README reports 64 server tests; I have not independently run them.</p>
+            <details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>Java TCP chat platform with concurrent rooms/sessions and pluggable persistence.</dd><dt>Architecture</dt><dd>Framed protocol, per-connection reader/writer threads, H2 or in-memory stores, optional TLS, authentication, and rate limits.</dd><dt>Status</dt><dd>README reports 64 server tests; not independently run here. Deployment maturity is unstated.</dd><dt>Joseph contribution</dt><dd>The largest initial implementation commit is credited to Kilo. Later 0ssy commits cover docs/run instructions and CI; core authorship is not claimed.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>Java 21</span><span>TCP</span><span>H2</span><span>64 tests</span></div><a class="project-link" href="https://github.com/0ssy/Multi-Threade-Chat-Server" target="_blank" rel="noopener" aria-label="View chat server on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card" data-categories="backend ai">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> AI infrastructure · backend</span><span class="project-number">08 / 17</span></div>
+            <h3>NEXUS<span>—</span>Agent Collaboration</h3>
+            <p class="project-description">Asynchronous API infrastructure for agent registration and management, JWT authentication, API-key generation, and audit events—with PostgreSQL pooling, Redis integration, and WebSocket support.</p>
+            <div class="project-foot"><div class="tag-list"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span></div><a class="project-link" href="https://github.com/0ssy/nexus" target="_blank" rel="noopener" aria-label="View NEXUS on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card" data-categories="systems ai">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> Cloud reliability · prototype</span><span class="project-number">09 / 17</span></div>
+            <h3>AEGIS<span>—</span>Reliability Platform</h3>
+            <p class="project-description">A local telemetry pipeline: host metrics flow through an HTTP ingestion service, persistent SQLite queue, worker, and indexed telemetry store. An optional AI advisor is designed to inform—not authorize—remediation. AWS deployment remains on the roadmap.</p>
+            <details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>Local telemetry and reliability prototype for collecting host signals and storing them durably.</dd><dt>Architecture</dt><dd>Monitor → HTTP ingestion → SQLite queue → worker/processor → telemetry store. AI advisor is informational and cannot authorize remediation.</dd><dt>Status</dt><dd>Local development; AWS deployment is pending. Automated recovery and production work remain planned.</dd><dt>Joseph contribution</dt><dd>Commits attributed to 0ssy span telemetry/control-plane, advisor, tracing/idempotency, reconciliation, and scheduler components.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>Python</span><span>Telemetry</span><span>SQLite</span><span>Reliability</span></div><a class="project-link" href="https://github.com/0ssy/AEGIS" target="_blank" rel="noopener" aria-label="View AEGIS on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card" data-categories="backend systems">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> Developer tool · résumé highlight</span><span class="project-number">10 / 17</span></div>
+            <h3>CLI Log Anomaly Analyzer</h3>
+            <p class="project-description">A Python command-line tool for structured logs that flags error-rate spikes, repeated messages, and periods of silence. It produces terminal, Markdown, and JSON reports with evidence references and automation-friendly exit codes.</p>
+            <details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>Local CLI that flags error spikes, repeated messages, and periods of silence in logs.</dd><dt>Architecture</dt><dd>Rule-based Python tool with line references, terminal/Markdown/JSON reports, and automation exit codes; no ML is claimed.</dd><dt>Status</dt><dd>One initial commit; ongoing maintenance and deployment are not stated.</dd><dt>Joseph contribution</dt><dd>Initial repository commit is attributed to 0ssy/Joseph Odari.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>Python</span><span>CLI</span><span>Log analysis</span><span>JSON / Markdown</span></div><a class="project-link" href="https://github.com/0ssy/CLI-Log-Anomaly-Analyzer" target="_blank" rel="noopener" aria-label="View CLI Log Anomaly Analyzer on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+            </div>
+          </section>
+          <section class="project-group" data-project-group="explorations" aria-labelledby="group-explorations">
+            <div class="project-group-heading"><h3 id="group-explorations">Other explorations</h3><p>Full-stack products, applied research, mobile tools, and AI infrastructure. MECOS leads this set as an AI-agent systems exploration.</p></div>
+            <div class="project-grid">
+              <article class="project-card" data-categories="ai systems">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> AI infrastructure · prominent exploration</span><span class="project-number">11 / 17</span></div>
+            <h3>MECOS / MakeOS</h3>
+            <p class="project-description">A local-first agent-system prototype exploring memory, perception, planning, and task execution. The public MECOS repository documents these goals, while its model router currently returns placeholders instead of invoking providers.</p>
+            <details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>Local-first agent-system prototype exploring memory, perception, reasoning, and task execution.</dd><dt>Architecture</dt><dd>Python, ChromaDB, sentence-transformers, asynchronous components, local/provider settings. Current model_router.py returns placeholders, not provider results.</dd><dt>Status</dt><dd>Prototype / WIP; end-to-end model orchestration is not verified.</dd><dt>Joseph contribution</dt><dd>Repository history credits 0ssy; sampled changes cover memory metrics and integrations. MakeOS is not verified as an official alias or separate repo.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>Python</span><span>Agent systems</span><span>Vector memory</span><span>Sandboxing</span></div><a class="project-link" href="https://github.com/0ssy/MECOS" target="_blank" rel="noopener" aria-label="View MECOS on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card" data-categories="ai backend"><div class="project-topline"><span class="project-label">Trading agent · prototype · repo name differs</span><span class="project-number">12 / 17</span></div><h3>IGGY<span>—</span>Algorithmic Trading Agent</h3><p class="project-description">A trading-agent concept pairing a Julia component with Python/LLM-assisted analysis and market indicators. The public candidate repository is named IIGY-v1, so its identity as IGGY is unconfirmed; its example order targets Binance testnet.</p><details class="project-details"><summary>Technical notes &amp; status</summary><dl class="project-facts"><dt>Purpose</dt><dd>Algorithmic-trading-agent concept, as named in the portfolio brief.</dd><dt>Architecture</dt><dd>Candidate IIGY-v1 describes a Julia engine, Python/LLM analysis, indicators, and a Binance testnet order example.</dd><dt>Status</dt><dd>Prototype; candidate repository name is IIGY-v1 and its identity as IGGY is unconfirmed. Example targets testnet, not live trading.</dd><dt>Joseph contribution</dt><dd>Candidate history credits commits to 0ssy; file-level authorship is not established.</dd></dl></details><div class="project-foot"><div class="tag-list"><span>Julia</span><span>Python</span><span>Binance testnet</span><span>Market indicators</span></div><a class="project-link" href="https://github.com/0ssy/IIGY-v1" target="_blank" rel="noopener">View candidate repository <span aria-hidden="true">↗</span></a></div></article>
+              <article class="project-card project-clay" data-categories="fullstack backend">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> Full-stack · frontend + backend</span><span class="project-number">13 / 17</span></div>
+            <h3>Furniture Production Tracker</h3>
+            <p class="project-description">A complete workflow app for customer orders, materials, production stages, payments, and deliveries. The React/TypeScript frontend works with a TypeScript, Node.js, and Express REST backend backed by MongoDB, with authentication and staff/admin access.</p>
+            <div class="project-foot"><div class="tag-list"><span>React</span><span>TypeScript</span><span>Node.js / Express</span><span>MongoDB</span></div><a class="project-link" href="https://github.com/0ssy/Custom-Furniture-Production-Tracker-SOE" target="_blank" rel="noopener" aria-label="View Furniture Production Tracker on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card project-clay" data-categories="fullstack backend">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> Full-stack · storefront + admin</span><span class="project-number">14 / 17</span></div>
+            <h3>J&amp;D Haven</h3>
+            <p class="project-description">A custom-merchandise storefront with a separate admin interface for products and orders. Supabase provides data, authentication, and storage; an edge function handles order-confirmation email.</p>
+            <div class="project-foot"><div class="tag-list"><span>JavaScript</span><span>Supabase</span><span>PostgreSQL</span><span>Edge Functions</span></div><a class="project-link" href="https://github.com/0ssy/J-D-Haven" target="_blank" rel="noopener" aria-label="View J and D Haven on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card project-cream" data-categories="ai systems">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> AI research · prototype</span><span class="project-number">15 / 17</span></div>
+            <h3>THE UNSEEN</h3>
+            <p class="project-description">An evidence-reasoning research prototype for astronomical signal searches. The work separates observation quality from detector results and records validation boundaries; it is not a validated discovery system.</p>
+            <div class="project-foot"><div class="tag-list"><span>Python</span><span>Evaluation</span><span>Evidence reasoning</span><span>Research</span></div><a class="project-link" href="https://github.com/0ssy/THE_UNSEEN" target="_blank" rel="noopener" aria-label="View THE UNSEEN on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card" data-categories="mobile systems">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> Android · photo tools</span><span class="project-number">16 / 17</span></div>
+            <h3>Frame Notes</h3>
+            <p class="project-description">A Kotlin photo-library app that indexes folders in the background, captures EXIF details, and supports search, filters, notes, tags, and shooting-pattern insights. Includes a privacy export that strips location and identity metadata.</p>
+            <div class="project-foot"><div class="tag-list"><span>Kotlin</span><span>Jetpack Compose</span><span>Room</span><span>WorkManager</span></div><a class="project-link" href="https://github.com/0ssy/Frame-Notes" target="_blank" rel="noopener" aria-label="View Frame Notes on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+              <article class="project-card" data-categories="backend systems">
+            <div class="project-topline"><span class="project-label"><i aria-hidden="true"></i> Data · course project</span><span class="project-number">17 / 17</span></div>
+            <h3>Campus Class Utilization Database</h3>
+            <p class="project-description">A relational database project built with Python and PostgreSQL, with the backend focused on organizing campus class-utilization data.</p>
+            <div class="project-foot"><div class="tag-list"><span>Python</span><span>PostgreSQL</span><span>Relational data</span><span>Backend</span></div><a class="project-link" href="https://github.com/0ssy/Campus_Class_Utilization_DataBase" target="_blank" rel="noopener" aria-label="View Campus Class Utilization Database on GitHub">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+            </div>
+          </section>
+        </div>
+        <p class="work-note"><span aria-hidden="true">↳</span> Project notes are grounded in repository code/docs and your résumé. Prototype and vertical-slice labels describe work in progress, not production deployment.</p>
+      </div>
+    </section>
+
+    <section class="notebook-section" id="notebook" aria-labelledby="notebook-title"><div class="section notebook-inner"><p class="eyebrow">Architecture notes · engineering journal</p><div class="section-heading-row"><h2 id="notebook-title">Think through<br /><em>the hard parts.</em></h2><p class="section-intro">Four short, evidence-led notes on architecture, execution paths, and engineering trade-offs.</p></div><div class="notebook-list"><article class="notebook-entry"><details><summary><span class="note-index">01 / ENGINEERING</span><span class="note-title">Building a thread-safe in-memory storage engine</span><span class="note-deck">Key → hash → shard lock → open-addressed table → WAL → disk. Sharding supports concurrent reads; globally serialized WAL writes favor ordering and recovery. No compaction, transactions, or replication are claimed.</span></summary><p><a href="https://github.com/0ssy/In-Memory--KV-store-Custom-Allocator" target="_blank" rel="noopener">Explore the implementation ↗</a></p></details></article><article class="notebook-entry"><details><summary><span class="note-index">02 / ENGINEERING</span><span class="note-title">Investigating zero-sized tensor expansion in OpenVINO</span><span class="note-deck">PyTorch → torch.export → aten.expand → OpenVINO conversion → CPU compile → compare outputs. PR #40952 is merged; the review discussion stressed directly asserting the expanded tensor shape and dtype.</span></summary><p><a href="https://github.com/openvinotoolkit/openvino/pull/40952" target="_blank" rel="noopener">Explore the implementation ↗</a></p></details></article><article class="notebook-entry"><details><summary><span class="note-index">03 / ENGINEERING</span><span class="note-title">Designing runtime provenance and causality</span><span class="note-deck">Application → TRS adapter → Observation / Intention / Commitment → verify → store, replay, query. TRS complements application databases and workflow tools; formal, audit, governance, and participant-validation work remains on its roadmap.</span></summary><p><a href="https://github.com/0ssy/trs-runtime" target="_blank" rel="noopener">Explore the implementation ↗</a></p></details></article><article class="notebook-entry"><details><summary><span class="note-index">04 / ENGINEERING</span><span class="note-title">Understanding checkpoint compatibility in LLM inference</span><span class="note-deck">Legacy checkpoint → discard only derived rope.freqs → strict load of remaining keys → focused tests. The gpt-fast change makes a narrow compatibility exception without disabling strict loading.</span></summary><p><a href="https://github.com/meta-pytorch/gpt-fast/pull/242" target="_blank" rel="noopener">Explore the implementation ↗</a></p></details></article></div></div></section><section class="opensource-section" id="opensource" aria-labelledby="opensource-title">
+      <div class="section section-compact">
+        <div class="section-rail"><span class="section-number">03</span><span class="rail-rule"></span><span class="rail-label">Upstream work</span></div>
+        <div class="opensource-content">
+          <p class="eyebrow">Small changes, durable fixes</p>
+          <div class="section-heading-row"><div><h2 id="opensource-title">Open source,<br /><em>with receipts.</em></h2></div><p class="section-intro">A few focused contributions to widely used AI tooling—each linked to its upstream pull request.</p></div>
+          <div class="pr-list">
+            <a class="pr-item" href="https://github.com/meta-pytorch/gpt-fast/pull/241" target="_blank" rel="noopener"><span class="pr-repo">meta-pytorch / gpt-fast</span><span class="pr-id">#241 · open</span><span class="pr-title">Validate `top_k` sampling inputs and add regression tests for invalid values.</span><span class="pr-arrow" aria-hidden="true">↗</span></a>
+            <a class="pr-item" href="https://github.com/meta-pytorch/gpt-fast/pull/242" target="_blank" rel="noopener"><span class="pr-repo">meta-pytorch / gpt-fast</span><span class="pr-id">#242 · open</span><span class="pr-title">Handle legacy `rope.freqs` checkpoint entries while keeping strict checks for other keys.</span><span class="pr-arrow" aria-hidden="true">↗</span></a>
+            <a class="pr-item" href="https://github.com/openvinotoolkit/openvino/pull/40952" target="_blank" rel="noopener"><span class="pr-repo">openvinotoolkit / openvino</span><span class="pr-id pr-merged">#40952 · merged</span><span class="pr-title">Add a PyTorch export regression test for a zero-sized expanded parameter before concatenation.</span><span class="pr-arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section toolbox-section" id="toolbox" aria-labelledby="toolbox-title">
+      <div class="section-rail"><span class="section-number">04</span><span class="rail-rule"></span><span class="rail-label">The toolkit</span></div>
+      <div class="toolbox-content">
+        <p class="eyebrow">Tools are means, not the story</p>
+        <div class="section-heading-row"><h2 id="toolbox-title">A practical<br /><em>engineering toolkit.</em></h2><p class="section-intro">The through-line is less about collecting frameworks and more about understanding contracts, state, failure, and recovery.</p></div>
+        <div class="toolbox-grid">
+          <article class="toolbox-card"><span class="toolbox-index">A / 01</span><h3>Backend &amp; APIs</h3><p>TypeScript, Node.js, Express, Python, FastAPI, REST, WebSockets, JWT, role-based access control</p></article>
+          <article class="toolbox-card"><span class="toolbox-index">B / 02</span><h3>AI &amp; data systems</h3><p>PyTorch, inference workflows, time-series evaluation, LLM planning, vector memory, model integration</p></article>
+          <article class="toolbox-card"><span class="toolbox-index">C / 03</span><h3>Systems &amp; infrastructure</h3><p>C++20, Java 21, Rust, concurrency, TCP/IP, persistence, runtimes, Linux, Docker, telemetry</p></article>
+          <article class="toolbox-card"><span class="toolbox-index">D / 04</span><h3>Data &amp; quality</h3><p>PostgreSQL, MongoDB, Redis, H2, SQL, Vitest, Supertest, regression testing, benchmarking, Git</p></article>
+        </div>
+        <div class="language-gallery" aria-label="Technologies evidenced in Joseph's public project repositories">
+          <p class="language-heading">Languages, frameworks &amp; tools</p>
+          <p class="technology-note">A cross-section of technologies present in project source, manifests, or CI—not a proficiency ranking.</p>
+          <div class="technology-group">
+            <h3>Languages &amp; low-level compute</h3>
+            <div class="language-icons" aria-label="Programming languages and compute technologies">
+              <span class="language-item"><img src="/public/images/languages/rust.png" alt="" width="48" height="48" loading="lazy"><span>Rust</span></span>
+              <span class="language-item"><img src="/public/images/languages/python.png" alt="" width="48" height="48" loading="lazy"><span>Python</span></span>
+              <span class="language-item"><img src="/public/images/languages/cpp.png" alt="" width="48" height="48" loading="lazy"><span>C++</span></span>
+              <span class="language-item"><img src="/public/images/languages/typescript.png" alt="" width="48" height="48" loading="lazy"><span>TypeScript</span></span>
+              <span class="language-item"><img src="/public/images/languages/javascript.png" alt="" width="48" height="48" loading="lazy"><span>JavaScript</span></span>
+              <span class="language-item"><img src="/public/images/languages/java.png" alt="" width="48" height="48" loading="lazy"><span>Java</span></span>
+              <span class="language-item"><img src="/public/images/languages/kotlin.png" alt="" width="48" height="48" loading="lazy"><span>Kotlin</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/go.png" alt="" width="30" height="30" loading="lazy"><span>Go</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/c-language.png" alt="" width="30" height="30" loading="lazy"><span>C</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/zig.png" alt="" width="30" height="30" loading="lazy"><span>Zig</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/cuda.png" alt="" width="30" height="30" loading="lazy"><span>CUDA*</span></span>
+            </div>
+            <p class="technology-footnote">* CUDA source and build features appear in Prometheus; successful GPU execution is not claimed.</p>
+          </div>
+          <div class="technology-group">
+            <h3>Frameworks &amp; application tools</h3>
+            <div class="language-icons" aria-label="Frameworks and application tools">
+              <span class="technology-item" data-drift><img src="/public/images/technologies/fastapi.png" alt="" width="30" height="30" loading="lazy"><span>FastAPI</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/pytorch.png" alt="" width="30" height="30" loading="lazy"><span>PyTorch</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/vite.png" alt="" width="30" height="30" loading="lazy"><span>Vite</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/react.png" alt="" width="30" height="30" loading="lazy"><span>React</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/express.png" alt="" width="30" height="30" loading="lazy"><span>Express</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/docker.png" alt="" width="30" height="30" loading="lazy"><span>Docker</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/cmake.png" alt="" width="30" height="30" loading="lazy"><span>CMake</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/qemu.png" alt="" width="30" height="30" loading="lazy"><span>QEMU</span></span>
+            </div>
+          </div>
+          <div class="technology-group">
+            <h3>Platforms, data &amp; infrastructure</h3>
+            <div class="language-icons" aria-label="Platforms, data systems, and infrastructure">
+              <span class="technology-item" data-drift><img src="/public/images/technologies/linux-tux.png" alt="" width="30" height="30" loading="lazy"><span>Linux</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/powershell.png" alt="" width="30" height="30" loading="lazy"><span>PowerShell</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/postgresql.png" alt="" width="30" height="30" loading="lazy"><span>PostgreSQL</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/mongodb.png" alt="" width="30" height="30" loading="lazy"><span>MongoDB</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/redis.png" alt="" width="30" height="30" loading="lazy"><span>Redis</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/supabase.png" alt="" width="30" height="30" loading="lazy"><span>Supabase</span></span>
+              <span class="technology-item" data-drift><img src="/public/images/technologies/chromadb.png" alt="" width="30" height="30" loading="lazy"><span>ChromaDB</span></span>
+            </div>
+            <p class="technology-footnote">Linux and PowerShell marks reflect repository CI, setup, or scripts—not universal platform support.</p>
+          </div>
+        </div>
+        <div class="standout-line"><span class="standout-mark" aria-hidden="true">✳</span><p><strong>What I bring:</strong> API design · failure-aware thinking · concurrency fundamentals · persistence and recovery · evidence-based testing · readable system boundaries</p></div>
+      </div>
+    </section>
+
+    <section class="education-band" aria-label="Education">
+      <div class="education-inner"><img class="education-emblem" src="/public/images/strathmore-university-emblem.png" alt="Strathmore University coat of arms" width="64" height="72" loading="lazy" /><div><p class="eyebrow">Currently studying</p><h2>Strathmore University</h2><p>Bachelor of Business Information Technology <span>·</span> Expected 2028</p></div><span class="education-location">Nairobi, Kenya</span></div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-gridline" aria-hidden="true"></div>
+      <div class="section-rail"><span class="section-number">05</span><span class="rail-rule"></span><span class="rail-label">Start a conversation</span></div>
+      <div class="contact-content"><p class="eyebrow">Have a useful problem?</p><h2 id="contact-title">Let’s build<br /><em>something solid.</em></h2><p class="contact-intro">I’m open to technical work, thoughtful collaborations, and conversations about backend engineering, systems, or AI infrastructure.</p>
+        <a class="button button-mint contact-cta" href="mailto:josephodari29@gmail.com?subject=Let%E2%80%99s%20connect">Email Joseph <span aria-hidden="true">↗</span></a>
+        <dl class="contact-details"><div><dt>Personal email</dt><dd><a href="mailto:josephodari29@gmail.com">josephodari29@gmail.com</a></dd></div><div><dt>University email</dt><dd><a href="mailto:iganihizu.joseph@starthmore.edu">iganihizu.joseph@starthmore.edu</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+254795006345">+254 795 006 345</a></dd></div></dl>
+      </div>
+      <div class="contact-footer"><span>Joseph Odari <i>·</i> Software &amp; Systems Engineer</span><div class="social-links"><a href="https://github.com/0ssy" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/joseph-odari-422b71449/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a><a href="/public/resume/Joseph_Odari_Resume_Final.pdf" download>Résumé <span aria-hidden="true">↓</span></a><a href="/public/resume/Joseph_Odari_Backend_Software_Engineer_CV.pdf" target="_blank" rel="noopener">Earlier backend CV <span aria-hidden="true">↗</span></a><a href="#top">Back to top ↑</a><a href="https://icons8.com" target="_blank" rel="noopener">Language icons by Icons8 ↗</a><a href="https://iconscout.com" target="_blank" rel="noopener">Technology marks by IconScout ↗</a><a href="https://freebiesupply.com/logos/linux-tux-logo/" target="_blank" rel="noopener">Linux mark by Freebie Supply ↗</a><a href="https://uxwing.com/zig-icon/" target="_blank" rel="noopener">Zig mark by UXWing ↗</a></div><span class="copyright">© <span id="year">2026</span> · Built with intention.</span></div>
+    </section>
+  </main>
+</body>
+</html>
