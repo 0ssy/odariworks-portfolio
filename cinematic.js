@@ -154,7 +154,8 @@
       sceneCanvas.style.opacity=String(config.sceneOpacity);resize();
       cleanupThree=()=>{
         document.removeEventListener('visibilitychange',visibility);removeEventListener('resize',onResize);
-        geo.dispose();renderer?.dispose();renderer?.forceContextLoss?.();
+        scene?.traverse(obj=>{obj.geometry?.dispose?.();if(Array.isArray(obj.material))obj.material.forEach(m=>m.dispose?.());else obj.material?.dispose?.()});
+        renderer?.dispose();renderer?.forceContextLoss?.();
       };
     }catch(err){sceneCanvas.hidden=true;renderer?.dispose();renderer=null}
   }
@@ -168,13 +169,9 @@
     const gsap=window.gsap;gsap.registerPlugin(window.ScrollTrigger);
     const ctx=gsap.context(()=>{
       // Additional choreography targets details not animated by the original reveal timeline.
-      gsap.utils.toArray('.about-photo,.proof-strip strong,.project-flow li,.toolbox-card,.contact-details>div').forEach((node,i)=>{
+      gsap.utils.toArray('.about-photo,.proof-strip strong,.project-flow li,.contact-details>div').forEach((node,i)=>{
         gsap.fromTo(node,{y:24,autoAlpha:0},{y:0,autoAlpha:1,duration:.72,ease:'power3.out',delay:(i%4)*.035,
           scrollTrigger:{trigger:node,start:'top 91%',once:true}});
-      });
-      gsap.utils.toArray('.project-card').forEach((card,i)=>{
-        gsap.fromTo(card,{y:34,rotateX:1.8,autoAlpha:0},{y:0,rotateX:0,autoAlpha:1,duration:.85,ease:'power3.out',
-          scrollTrigger:{trigger:card,start:'top 88%',once:true}});
       });
       const aboutPhoto=document.querySelector('.about-photo');
       if(aboutPhoto&&matchMedia('(min-width: 761px)').matches){
