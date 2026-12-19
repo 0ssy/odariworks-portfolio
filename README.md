@@ -1,20 +1,18 @@
 # Joseph Odari — Portfolio
 
-A static, responsive personal engineering portfolio. The redesign is implemented as an additive layer over the existing site so the existing content, identity, project records, and brand palette remain intact.
+A static, responsive personal software-engineering portfolio. The cinematic revision is built directly into the existing HTML/CSS/JavaScript site; there is no framework migration or build step.
 
 ## Run locally
-
-Serve the repository root as a static site. No build step is required. For example:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open `http://localhost:8000`.
+Open `http://localhost:8000`.
 
-## Visual system
+## Identity and visual system
 
-The site retains the original palette exactly:
+The original visual identity and five brand colours are preserved exactly:
 
 | Token | Value |
 |---|---|
@@ -24,41 +22,36 @@ The site retains the original palette exactly:
 | Terracotta | `#D0542D` |
 | Clay | `#685B53` |
 
-The visual language is editorial and cinematic rather than a generic dark developer template: oversized staggered hero typography, layered radial atmosphere, a framed portrait, chapter rails, an ink-coloured project feature, architectural project cards, and a high-contrast contact finale.
+The design uses the existing Arial/system sans and monospace typography. It is an editorial personal portfolio: a cream opening frame, real portrait, quiet chapter markers, a mint-tinted project field, readable project records, and the original ink-and-cream contact close. It intentionally avoids a generic dark developer theme, excessive decorative panels, and unnecessary 3D ornament.
 
 ## Motion storyboard
 
-1. **Opening frame** — the existing GSAP timeline reveals the eyebrow, staggered title lines, supporting copy, portrait and scroll cue. A short light sweep closes the sequence; there is no loading gate.
-2. **Chapter one / About** — the portrait and proof strip enter on scroll; the photo has a restrained depth shift. The biography and existing evidence remain readable without motion.
-3. **Project sequence** — existing ScrollTrigger reveals introduce the project groups and cards. Architecture paths and technical notes remain native HTML. Pointer users get a small tilt and a local light response; touch users get the static, readable card.
-4. **Notebook / Open source / Toolkit** — editorial note entries, open-source content and skill categories use the same stagger-and-reveal language. Technology marks drift gently only while their section is in view.
-5. **Closing frame** — contact details arrive as a final chapter against the original ink surface. The fixed top rule tracks document progress.
+1. **Opening frame:** existing GSAP timeline reveals the eyebrow, three staggered title lines, supporting copy, portrait, and scroll cue. A brief light sweep completes the entrance; the page is immediately usable.
+2. **About:** existing ScrollTrigger chapter reveal introduces the personal background, portrait, proof strip, and notes. No content is hidden behind an intro or interaction.
+3. **Project gallery:** projects retain their technical descriptions, status notes, links, tags, architecture paths, and filters. The lead card is visually emphasized; the remaining work is arranged as a consistent two-column editorial index on desktop and a single readable column on mobile.
+4. **Notebook, Open Source, Toolkit and Education:** the same typography, fine rules, restrained hover response and reveal rhythm carry through these supporting chapters.
+5. **Contact:** the original ink closing section remains the visual endpoint, with clear contact details and links.
 
 ## Animation architecture
 
-- `script.js` owns the original navigation, project filtering, hero GSAP timeline, chapter reveals, particle canvas and motion preference handling.
-- `cinematic.js` adds the scroll-progress rule, cursor parallax, project pointer lighting/tilt, active-section navigation state, selected GSAP chapter details, and the lazy-loaded Three.js hero composition.
-- `cinematic.css` owns the full visual treatment and responsive layout overrides. It uses the existing CSS variables and palette.
-- Three.js is requested only for fine-pointer desktop contexts, after the page becomes idle. Its architectural wireframe frame and orbit lines are paused when off-screen or when the document is hidden. WebGL or CDN failure hides the canvas while preserving the CSS atmosphere and portrait.
-- Both layers respect `prefers-reduced-motion`. Reduced-motion users retain all content and navigation without the animated scene, pointer effects or scroll choreography.
+- `script.js` is the single motion controller. It owns navigation, project filters, the hero GSAP timeline, ScrollTrigger chapter reveals, the lightweight canvas particle field, pointer parallax, and reduced-motion handling.
+- `cinematic.css` is a focused visual layer over `styles.css`. It changes composition, type scale, section rhythm, project hierarchy, responsive layout and hover treatments while consuming the original palette tokens.
+- Three.js is deliberately not loaded. The existing particle canvas and layered CSS atmosphere already provide the subtle spatial motion the page needs; a 3D object competing with the portrait did not improve the composition.
+- The hero scene remains usable if GSAP/CDN loading fails because all content is present in HTML and the base CSS layout remains intact.
+- `prefers-reduced-motion` disables the motion choreography and atmosphere while leaving the page content and controls available.
 
 ## Customization
 
-Edit the configuration near the top of `script.js` to tune the main reveal system:
+Edit `window.JO_MOTION_CONFIG` near the top of `script.js`:
 
 - `heroDuration`, `heroStagger`, `ease`
 - `revealDuration`, `revealStagger`, `revealDistance`, `revealStart`
-- `parallaxDistance`, `pointerTilt`
+- `parallaxDistance`, `pointerTilt`, `pointerSmoothing`
 - `atmosphereParticleCount`, `atmosphereParticleSpeed`, `atmosphereOpacity`
+- `iconDriftDistance`, `iconDriftDuration`, `iconHoverScale`
 
-Edit `window.JO_CINEMA_CONFIG` near the top of `cinematic.js` to tune the additional layer:
+Edit `cinematic.css` to adjust section spacing, type scale, card layout and responsive breakpoints. Keep the colour tokens in `styles.css` unchanged.
 
-- `threeEnabled`, `particleCount`, `particleSize`
-- `autoRotate`, `pointerStrength`, `sceneOpacity`
-- `projectTilt`, `cursorParallax`
+## Validation
 
-The CSS timing curve and layout scale are centralized in `cinematic.css` as `--cinema-curve` and `--cinema-gutter`. Keep the palette tokens in `styles.css` unchanged to preserve the site's identity.
-
-## Validation and review
-
-The JavaScript syntax and structural HTML references are checked before review. A real browser QA pass is still required for visual comparison across desktop, tablet and mobile, keyboard navigation, reduced-motion behaviour, console errors, and runtime performance. The production site is not changed by this branch; review the preview before merging or deploying.
+JavaScript syntax, CSS brace balance, asset references, requested section IDs, project-name presence, and palette preservation are checked before review. A real interactive browser pass is still required for visual comparison at desktop/tablet/mobile sizes, keyboard walkthrough, console/network errors and runtime performance. The production Manus site is not changed by this branch; review the preview before merging or deploying.
