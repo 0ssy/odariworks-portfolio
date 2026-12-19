@@ -4,4 +4,4 @@ Static portfolio website for Joseph Odari. This repository contains the validate
 
 ## Deploy
 
-This is a static site; serve this directory as the project root. It is connected to Vercel for deployment. The Vercel deployment is separate from the existing Manus-hosted website.
+This is a static site; serve this directory as the project root with no build command. The repository is ready to connect to Vercel. The Vercel deployment will be separate from the existing Manus-hosted website.
