@@ -471,3 +471,116 @@ body { overflow-x: clip; }
   }
   .contact-footer { margin: 3rem auto 0; }
 }
+
+
+/* Interactive editorial layer — tactile detail, not extra decoration. */
+.hero-system-orbit {
+  position: absolute;
+  z-index: 0;
+  inset: -5% -11% -4% -9%;
+  pointer-events: none;
+  opacity: .82;
+  transform: translate3d(var(--orbit-x,0),var(--orbit-y,0),0);
+  transition: transform .35s cubic-bezier(.2,.72,.25,1);
+}
+.hero-system-orbit svg { width: 100%; height: 100%; overflow: visible; }
+.hero-system-orbit .orbit {
+  fill: none;
+  stroke: rgba(43,58,57,.15);
+  stroke-width: 1;
+  stroke-dasharray: 3 8;
+}
+.hero-system-orbit .orbit-two { stroke: rgba(74,186,148,.34); stroke-dasharray: none; }
+.hero-system-orbit .orbit-path {
+  fill: none;
+  stroke: rgba(43,58,57,.42);
+  stroke-width: 1.2;
+  stroke-dasharray: 4 7;
+  vector-effect: non-scaling-stroke;
+}
+.hero-system-orbit .orbit-path-soft { stroke: rgba(74,186,148,.45); }
+.hero-system-orbit .orbit-node { fill: var(--cream); stroke: var(--ink); stroke-width: 2; }
+.hero-system-orbit .orbit-node-hot { fill: var(--mint); stroke: var(--ink); }
+.orbit-label {
+  position: absolute;
+  padding: .4rem .55rem;
+  color: var(--ink);
+  background: rgba(255,237,183,.86);
+  border: 1px solid rgba(43,58,57,.2);
+  font: 700 .5rem var(--mono);
+  letter-spacing: .12em;
+  box-shadow: 3px 3px 0 rgba(43,58,57,.08);
+}
+.orbit-label b { color: var(--terracotta); margin-left: .35rem; }
+.orbit-label-a { top: 18%; left: 4%; }
+.orbit-label-b { right: 0; top: 47%; }
+.orbit-label-c { bottom: 13%; left: 12%; }
+.hero-portrait-wrap { isolation: isolate; }
+.hero-portrait-wrap .portrait-frame,
+.hero-portrait-wrap .portrait-index { z-index: 2; }
+.hero-portrait-wrap .portrait-light { z-index: -1; }
+.project-card {
+  --card-pointer-x: 50%;
+  --card-pointer-y: 50%;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.project-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(360px circle at var(--card-pointer-x) var(--card-pointer-y), rgba(74,186,148,.22), transparent 70%);
+  transition: opacity .28s ease;
+}
+.project-card:hover::before,
+.project-card:focus-within::before { opacity: 1; }
+.project-card .project-topline,
+.project-card h3,
+.project-card > p,
+.project-card .project-flow,
+.project-card .project-details,
+.project-card .project-foot,
+.project-card .project-stamp { position: relative; z-index: 1; }
+.project-card .project-topline { transition: transform .35s var(--ow-ease); }
+.project-card:hover .project-topline { transform: translateY(-2px); }
+.project-group[data-project-group="featured"] .project-card:first-child::before {
+  background: radial-gradient(420px circle at var(--card-pointer-x) var(--card-pointer-y), rgba(74,186,148,.2), transparent 72%);
+}
+.project-group[data-project-group="featured"] .project-card:not(:first-child) {
+  min-height: 340px;
+  background-image: linear-gradient(135deg, rgba(74,186,148,.08), transparent 55%);
+}
+.project-group[data-project-group="featured"] .project-card:not(:first-child)::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 4.4rem;
+  right: 1.4rem;
+  width: 74px;
+  height: 74px;
+  border: 1px solid rgba(43,58,57,.16);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 50% 50%, var(--mint) 0 3px, transparent 4px),
+    repeating-conic-gradient(from 0deg, rgba(43,58,57,.28) 0 1deg, transparent 1deg 30deg);
+  opacity: .38;
+  pointer-events: none;
+  transition: transform .5s var(--ow-ease),opacity .3s ease;
+}
+.project-group[data-project-group="featured"] .project-card:not(:first-child):hover::after {
+  transform: rotate(28deg) scale(1.08);
+  opacity: .75;
+}
+@media (max-width: 760px) {
+  .hero-system-orbit { inset: -2% -12% 0; opacity: .48; }
+  .orbit-label { font-size: .43rem; }
+  .project-group[data-project-group="featured"] .project-card:not(:first-child) { min-height: 0; }
+  .project-group[data-project-group="featured"] .project-card:not(:first-child)::after { width: 52px; height: 52px; top: 3.8rem; right: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-system-orbit, .project-card::before, .project-card::after { transition: none !important; }
+}
