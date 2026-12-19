@@ -163,8 +163,38 @@
     if(raf)cancelAnimationFrame(raf);raf=0;observer?.disconnect();observer=null;
     cleanupThree();renderer=null;scene=null;camera=null;rig=null;
   }
+  function initScrollChoreography(){
+    if(reduce.matches||!window.gsap||!window.ScrollTrigger)return;
+    const gsap=window.gsap;gsap.registerPlugin(window.ScrollTrigger);
+    const ctx=gsap.context(()=>{
+      // Additional choreography targets details not animated by the original reveal timeline.
+      gsap.utils.toArray('.about-photo,.proof-strip strong,.project-flow li,.toolbox-card,.contact-details>div').forEach((node,i)=>{
+        gsap.fromTo(node,{y:24,autoAlpha:0},{y:0,autoAlpha:1,duration:.72,ease:'power3.out',delay:(i%4)*.035,
+          scrollTrigger:{trigger:node,start:'top 91%',once:true}});
+      });
+      gsap.utils.toArray('.project-card').forEach((card,i)=>{
+        gsap.fromTo(card,{y:34,rotateX:1.8,autoAlpha:0},{y:0,rotateX:0,autoAlpha:1,duration:.85,ease:'power3.out',
+          scrollTrigger:{trigger:card,start:'top 88%',once:true}});
+      });
+      const aboutPhoto=document.querySelector('.about-photo');
+      if(aboutPhoto&&matchMedia('(min-width: 761px)').matches){
+        gsap.to(aboutPhoto,{y:-28,ease:'none',scrollTrigger:{trigger:'#about',start:'top bottom',end:'bottom top',scrub:.8}});
+      }
+      const work=document.querySelector('.work-section');
+      if(work){
+        gsap.fromTo(work,{backgroundPosition:'50% 0%'},{backgroundPosition:'50% 100%',ease:'none',
+          scrollTrigger:{trigger:work,start:'top bottom',end:'bottom top',scrub:1}});
+      }
+      gsap.utils.toArray('.language-item').forEach((item,i)=>{
+        gsap.fromTo(item,{y:14,autoAlpha:0},{y:0,autoAlpha:1,duration:.5,delay:(i%7)*.04,ease:'power2.out',
+          scrollTrigger:{trigger:item,start:'top 94%',once:true}});
+      });
+    },document.body);
+    return ()=>ctx.revert();
+  }
+  let scrollCleanup=null;
   function init(){
-    initHeroPointer();initProjectInteractions();initChapterNavigation();
+    initHeroPointer();initProjectInteractions();initChapterNavigation();scrollCleanup=initScrollChoreography();
     if(fine.matches&&!reduce.matches){
       const start=()=>loadThree();
       if('requestIdleCallback'in window)requestIdleCallback(start,{timeout:1800});
@@ -176,7 +206,7 @@
   init();
   window.JO_CINEMA={
     config,
-    destroy:()=>{destroyThree();cardCleanups.forEach(fn=>fn());cardCleanups=[];if(hero&&heroPointer)hero.removeEventListener('pointermove',heroPointer)},
+    destroy:()=>{destroyThree();scrollCleanup?.();cardCleanups.forEach(fn=>fn());cardCleanups=[];if(hero&&heroPointer)hero.removeEventListener('pointermove',heroPointer)},
     refresh:()=>window.ScrollTrigger?.refresh()
   };
 })();
