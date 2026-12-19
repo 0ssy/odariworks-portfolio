@@ -120,7 +120,7 @@
   pointer-events: none;
 }
 .project-card:hover {
-  transform: translateY(-7px);
+  transform: perspective(1100px) rotateX(var(--card-tilt-y, 0deg)) rotateY(var(--card-tilt-x, 0deg)) translateY(-7px);
   box-shadow: 0 24px 55px rgba(43,58,57,.13);
 }
 .project-card:hover::before { opacity: 1; }
