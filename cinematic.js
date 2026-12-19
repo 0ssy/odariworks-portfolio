@@ -190,7 +190,6 @@
     },document.body);
     return ()=>ctx.revert();
   }
-  let scrollCleanup=null;
   function init(){
     initHeroPointer();initProjectInteractions();initChapterNavigation();scrollCleanup=initScrollChoreography();
     if(fine.matches&&!reduce.matches){
